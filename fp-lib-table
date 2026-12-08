@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+
+  (lib (name "VK316_02") (type "KiCad") (uri "C:/Users/PC/Desktop/KiCad/VK316_02/libs/VK316_02.pretty") (options "") (descr "")))
